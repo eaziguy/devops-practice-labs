@@ -1,6 +1,6 @@
 # Devops Pratice Lab
 
-this repository contains my hands on journey into Devops, where i am learning and precticing linux, Git, amd system fundermentals.
+this repository contains my hands on journey into Devops, where i am learning and practicing linux, Git, amd system fundermentals.
 
 ---
 
